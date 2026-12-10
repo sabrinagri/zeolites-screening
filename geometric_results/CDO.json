@@ -1,0 +1,13 @@
+{
+  "MOF": "CDO.cif",
+  "LCD": 4.98695,
+  "PLD": 3.04005,
+  "AV_Volume_fraction": 0.40272,
+  "AV_cm3_per_g": 0.223574,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 197.543,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.00794,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00440796
+}

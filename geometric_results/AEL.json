@@ -1,0 +1,13 @@
+{
+  "MOF": "AEL.cif",
+  "LCD": 5.22554,
+  "PLD": 4.07159,
+  "AV_Volume_fraction": 0.36472,
+  "AV_cm3_per_g": 0.190527,
+  "ASA_m2_per_g": 276.376,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.0135,
+  "N2_pore_volume": 0.00705231,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

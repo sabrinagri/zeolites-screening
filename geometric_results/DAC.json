@@ -1,0 +1,13 @@
+{
+  "MOF": "DAC.cif",
+  "LCD": 4.79198,
+  "PLD": 3.42236,
+  "AV_Volume_fraction": 0.42556,
+  "AV_cm3_per_g": 0.244395,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 273.3,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.01014,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0058233
+}

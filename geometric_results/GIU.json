@@ -1,0 +1,13 @@
+{
+  "MOF": "GIU.cif",
+  "LCD": 5.85726,
+  "PLD": 2.15435,
+  "AV_Volume_fraction": 0.42968,
+  "AV_cm3_per_g": 0.2514,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 315.226,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.02204,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0128953
+}

@@ -1,0 +1,13 @@
+{
+  "MOF": "BIK.cif",
+  "LCD": 3.76407,
+  "PLD": 3.14631,
+  "AV_Volume_fraction": 0.3806,
+  "AV_cm3_per_g": 0.204367,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 7.43857,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 2e-05,
+  "N2_NAV_pore_volume_cm3_per_g": 1.07392e-05
+}

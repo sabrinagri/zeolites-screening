@@ -1,0 +1,13 @@
+{
+  "MOF": "ATS.cif",
+  "LCD": 6.58439,
+  "PLD": 6.37122,
+  "AV_Volume_fraction": 0.46706,
+  "AV_cm3_per_g": 0.291348,
+  "ASA_m2_per_g": 570.465,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.07158,
+  "N2_pore_volume": 0.0446509,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

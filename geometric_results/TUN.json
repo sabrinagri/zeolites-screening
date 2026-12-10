@@ -1,0 +1,13 @@
+{
+  "MOF": "TUN.cif",
+  "LCD": 8.04241,
+  "PLD": 4.9923,
+  "AV_Volume_fraction": 0.41642,
+  "AV_cm3_per_g": 0.237036,
+  "ASA_m2_per_g": 508.267,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.04546,
+  "N2_pore_volume": 0.0258769,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

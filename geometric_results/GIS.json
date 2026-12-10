@@ -1,0 +1,13 @@
+{
+  "MOF": "GIS.cif",
+  "LCD": 4.5682,
+  "PLD": 2.87958,
+  "AV_Volume_fraction": 0.45858,
+  "AV_cm3_per_g": 0.280308,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 201.691,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.00524,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00320297
+}

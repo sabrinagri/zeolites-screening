@@ -1,0 +1,13 @@
+{
+  "MOF": "AET.cif",
+  "LCD": 7.76765,
+  "PLD": 7.17001,
+  "AV_Volume_fraction": 0.40808,
+  "AV_cm3_per_g": 0.224571,
+  "ASA_m2_per_g": 387.175,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.073,
+  "N2_pore_volume": 0.0401728,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

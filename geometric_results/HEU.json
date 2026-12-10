@@ -1,0 +1,13 @@
+{
+  "MOF": "HEU.cif",
+  "LCD": 5.22412,
+  "PLD": 3.26915,
+  "AV_Volume_fraction": 0.41894,
+  "AV_cm3_per_g": 0.239669,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 288.968,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.0121,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00692223
+}

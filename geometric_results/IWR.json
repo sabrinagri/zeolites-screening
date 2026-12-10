@@ -1,0 +1,13 @@
+{
+  "MOF": "IWR.cif",
+  "LCD": 6.9016,
+  "PLD": 5.50682,
+  "AV_Volume_fraction": 0.48782,
+  "AV_cm3_per_g": 0.312589,
+  "ASA_m2_per_g": 789.415,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.08716,
+  "N2_pore_volume": 0.0558511,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

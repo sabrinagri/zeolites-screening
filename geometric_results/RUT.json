@@ -1,0 +1,13 @@
+{
+  "MOF": "RUT.cif",
+  "LCD": 5.4174,
+  "PLD": 1.88258,
+  "AV_Volume_fraction": 0.40238,
+  "AV_cm3_per_g": 0.222446,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 259.417,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.0137,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0075737
+}

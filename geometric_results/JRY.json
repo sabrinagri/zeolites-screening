@@ -1,0 +1,13 @@
+{
+  "MOF": "JRY.cif",
+  "LCD": 4.10173,
+  "PLD": 3.72442,
+  "AV_Volume_fraction": 0.39176,
+  "AV_cm3_per_g": 0.21254,
+  "ASA_m2_per_g": 164.383,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.00334,
+  "N2_pore_volume": 0.00181204,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "MOF": "EWO.cif",
+  "LCD": 4.64265,
+  "PLD": 3.32446,
+  "AV_Volume_fraction": 0.3672,
+  "AV_cm3_per_g": 0.193025,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 86.9675,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.0032,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00168214
+}

@@ -1,0 +1,13 @@
+{
+  "MOF": "UOV.cif",
+  "LCD": 6.57754,
+  "PLD": 5.78406,
+  "AV_Volume_fraction": 0.46582,
+  "AV_cm3_per_g": 0.287572,
+  "ASA_m2_per_g": 708.328,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.06904,
+  "N2_pore_volume": 0.0426216,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

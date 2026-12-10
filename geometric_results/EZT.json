@@ -1,0 +1,13 @@
+{
+  "MOF": "EZT.cif",
+  "LCD": 5.90376,
+  "PLD": 5.61065,
+  "AV_Volume_fraction": 0.43408,
+  "AV_cm3_per_g": 0.252955,
+  "ASA_m2_per_g": 513.998,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.04898,
+  "N2_pore_volume": 0.0285426,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

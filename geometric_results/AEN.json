@@ -1,0 +1,13 @@
+{
+  "MOF": "AEN.cif",
+  "LCD": 3.90726,
+  "PLD": 3.18878,
+  "AV_Volume_fraction": 0.34158,
+  "AV_cm3_per_g": 0.170092,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 9.29104,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.00016,
+  "N2_NAV_pore_volume_cm3_per_g": 7.96729e-05
+}

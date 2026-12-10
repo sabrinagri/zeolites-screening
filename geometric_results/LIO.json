@@ -1,0 +1,13 @@
+{
+  "MOF": "LIO.cif",
+  "LCD": 5.56452,
+  "PLD": 1.89781,
+  "AV_Volume_fraction": 0.41928,
+  "AV_cm3_per_g": 0.238345,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 255.749,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.01618,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00919773
+}

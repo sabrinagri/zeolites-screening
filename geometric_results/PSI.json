@@ -1,0 +1,13 @@
+{
+  "MOF": "PSI.cif",
+  "LCD": 5.3463,
+  "PLD": 4.42675,
+  "AV_Volume_fraction": 0.32536,
+  "AV_cm3_per_g": 0.15855,
+  "ASA_m2_per_g": 137.044,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.0089,
+  "N2_pore_volume": 0.00433704,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

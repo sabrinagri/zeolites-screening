@@ -1,0 +1,13 @@
+{
+  "MOF": "GOO.cif",
+  "LCD": 3.93929,
+  "PLD": 2.59617,
+  "AV_Volume_fraction": 0.38896,
+  "AV_cm3_per_g": 0.20559,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 37.2728,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.0003,
+  "N2_NAV_pore_volume_cm3_per_g": 0.000158569
+}

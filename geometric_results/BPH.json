@@ -1,0 +1,13 @@
+{
+  "MOF": "BPH.cif",
+  "LCD": 9.10839,
+  "PLD": 5.61418,
+  "AV_Volume_fraction": 0.52006,
+  "AV_cm3_per_g": 0.356461,
+  "ASA_m2_per_g": 835.592,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.10666,
+  "N2_pore_volume": 0.0731071,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

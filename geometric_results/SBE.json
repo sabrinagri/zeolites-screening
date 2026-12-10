@@ -1,0 +1,13 @@
+{
+  "MOF": "SBE.cif",
+  "LCD": 12.09716,
+  "PLD": 6.83474,
+  "AV_Volume_fraction": 0.54714,
+  "AV_cm3_per_g": 0.399331,
+  "ASA_m2_per_g": 832.15,
+  "NASA_m2_per_g": 38.8924,
+  "N2_Volume_fraction": 0.16312,
+  "N2_pore_volume": 0.119053,
+  "N2_NAV_Volume_fraction": 0.00138,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00100719
+}

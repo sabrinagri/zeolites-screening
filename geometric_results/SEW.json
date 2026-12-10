@@ -1,0 +1,13 @@
+{
+  "MOF": "SEW.cif",
+  "LCD": 6.24454,
+  "PLD": 4.77523,
+  "AV_Volume_fraction": 0.43824,
+  "AV_cm3_per_g": 0.258095,
+  "ASA_m2_per_g": 647.846,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.05526,
+  "N2_pore_volume": 0.0325446,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

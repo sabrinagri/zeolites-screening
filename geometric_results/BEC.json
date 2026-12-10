@@ -1,0 +1,13 @@
+{
+  "MOF": "BEC.cif",
+  "LCD": 6.23638,
+  "PLD": 5.90749,
+  "AV_Volume_fraction": 0.50304,
+  "AV_cm3_per_g": 0.333427,
+  "ASA_m2_per_g": 899.721,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.09612,
+  "N2_pore_volume": 0.0637106,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

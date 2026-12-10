@@ -1,0 +1,13 @@
+{
+  "MOF": "HZF.cif",
+  "LCD": 10.89196,
+  "PLD": 10.37711,
+  "AV_Volume_fraction": 0.64876,
+  "AV_cm3_per_g": 0.598183,
+  "ASA_m2_per_g": 1476.49,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.30782,
+  "N2_pore_volume": 0.283822,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

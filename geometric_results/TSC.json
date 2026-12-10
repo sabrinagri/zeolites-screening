@@ -1,0 +1,13 @@
+{
+  "MOF": "TSC.cif",
+  "LCD": 15.87086,
+  "PLD": 3.68135,
+  "AV_Volume_fraction": 0.5633,
+  "AV_cm3_per_g": 0.427166,
+  "ASA_m2_per_g": 809.786,
+  "NASA_m2_per_g": 26.2329,
+  "N2_Volume_fraction": 0.18096,
+  "N2_pore_volume": 0.137227,
+  "N2_NAV_Volume_fraction": 0.00074,
+  "N2_NAV_pore_volume_cm3_per_g": 0.000561163
+}

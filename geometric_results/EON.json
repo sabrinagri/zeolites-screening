@@ -1,0 +1,13 @@
+{
+  "MOF": "EON.cif",
+  "LCD": 7.26853,
+  "PLD": 6.38739,
+  "AV_Volume_fraction": 0.4436,
+  "AV_cm3_per_g": 0.264028,
+  "ASA_m2_per_g": 314.349,
+  "NASA_m2_per_g": 103.174,
+  "N2_Volume_fraction": 0.04176,
+  "N2_pore_volume": 0.0248553,
+  "N2_NAV_Volume_fraction": 0.00504,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00299978
+}

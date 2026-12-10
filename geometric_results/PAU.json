@@ -1,0 +1,13 @@
+{
+  "MOF": "PAU.cif",
+  "LCD": 10.08159,
+  "PLD": 3.66104,
+  "AV_Volume_fraction": 0.47466,
+  "AV_cm3_per_g": 0.29934,
+  "ASA_m2_per_g": 141.413,
+  "NASA_m2_per_g": 246.449,
+  "N2_Volume_fraction": 0.01326,
+  "N2_pore_volume": 0.00836231,
+  "N2_NAV_Volume_fraction": 0.01384,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00872808
+}

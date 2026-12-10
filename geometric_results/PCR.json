@@ -1,0 +1,13 @@
+{
+  "MOF": "PCR.cif",
+  "LCD": 5.60181,
+  "PLD": 3.79966,
+  "AV_Volume_fraction": 0.37672,
+  "AV_cm3_per_g": 0.201367,
+  "ASA_m2_per_g": 123.705,
+  "NASA_m2_per_g": 85.7213,
+  "N2_Volume_fraction": 0.00408,
+  "N2_pore_volume": 0.00218087,
+  "N2_NAV_Volume_fraction": 0.00642,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00343166
+}

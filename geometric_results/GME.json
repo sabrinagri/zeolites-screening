@@ -1,0 +1,13 @@
+{
+  "MOF": "GME.cif",
+  "LCD": 7.11746,
+  "PLD": 6.69656,
+  "AV_Volume_fraction": 0.50128,
+  "AV_cm3_per_g": 0.333805,
+  "ASA_m2_per_g": 545.751,
+  "NASA_m2_per_g": 79.4889,
+  "N2_Volume_fraction": 0.0621,
+  "N2_pore_volume": 0.0413527,
+  "N2_NAV_Volume_fraction": 0.00226,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00150494
+}

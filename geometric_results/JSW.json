@@ -1,0 +1,13 @@
+{
+  "MOF": "JSW.cif",
+  "LCD": 4.98415,
+  "PLD": 2.17672,
+  "AV_Volume_fraction": 0.4,
+  "AV_cm3_per_g": 0.217681,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 217.839,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.01128,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00613861
+}

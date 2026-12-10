@@ -1,0 +1,13 @@
+{
+  "MOF": "LTL.cif",
+  "LCD": 9.61198,
+  "PLD": 7.09968,
+  "AV_Volume_fraction": 0.4511,
+  "AV_cm3_per_g": 0.270409,
+  "ASA_m2_per_g": 498.841,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.08658,
+  "N2_pore_volume": 0.0518998,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

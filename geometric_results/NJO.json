@@ -1,0 +1,13 @@
+{
+  "MOF": "NJO.cif",
+  "LCD": 12.47534,
+  "PLD": 11.74369,
+  "AV_Volume_fraction": 0.59688,
+  "AV_cm3_per_g": 0.487081,
+  "ASA_m2_per_g": 1029.97,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.26374,
+  "N2_pore_volume": 0.215224,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

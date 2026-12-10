@@ -1,0 +1,13 @@
+{
+  "MOF": "SBS.cif",
+  "LCD": 10.9769,
+  "PLD": 6.86668,
+  "AV_Volume_fraction": 0.54842,
+  "AV_cm3_per_g": 0.400641,
+  "ASA_m2_per_g": 979.697,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.16422,
+  "N2_pore_volume": 0.119969,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

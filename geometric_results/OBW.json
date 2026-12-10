@@ -1,0 +1,13 @@
+{
+  "MOF": "OBW.cif",
+  "LCD": 8.8607,
+  "PLD": 4.78303,
+  "AV_Volume_fraction": 0.585,
+  "AV_cm3_per_g": 0.46069,
+  "ASA_m2_per_g": 887.48,
+  "NASA_m2_per_g": 183.727,
+  "N2_Volume_fraction": 0.09228,
+  "N2_pore_volume": 0.0726709,
+  "N2_NAV_Volume_fraction": 0.00698,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00549678
+}

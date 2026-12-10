@@ -1,0 +1,13 @@
+{
+  "MOF": "WEI.cif",
+  "LCD": 3.79248,
+  "PLD": 3.03437,
+  "AV_Volume_fraction": 0.45906,
+  "AV_cm3_per_g": 0.278776,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 30.279,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.00014,
+  "N2_NAV_pore_volume_cm3_per_g": 8.50185e-05
+}

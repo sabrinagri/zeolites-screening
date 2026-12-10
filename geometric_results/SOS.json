@@ -1,0 +1,13 @@
+{
+  "MOF": "SOS.cif",
+  "LCD": 4.38679,
+  "PLD": 3.82561,
+  "AV_Volume_fraction": 0.45048,
+  "AV_cm3_per_g": 0.266099,
+  "ASA_m2_per_g": 217.303,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.0046,
+  "N2_pore_volume": 0.00271723,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

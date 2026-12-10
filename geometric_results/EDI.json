@@ -1,0 +1,13 @@
+{
+  "MOF": "EDI.cif",
+  "LCD": 4.88186,
+  "PLD": 3.03748,
+  "AV_Volume_fraction": 0.46826,
+  "AV_cm3_per_g": 0.288624,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 244.933,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.00726,
+  "N2_NAV_pore_volume_cm3_per_g": 0.00447488
+}

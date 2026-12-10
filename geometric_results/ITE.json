@@ -1,0 +1,13 @@
+{
+  "MOF": "ITE.cif",
+  "LCD": 7.77939,
+  "PLD": 3.81465,
+  "AV_Volume_fraction": 0.47052,
+  "AV_cm3_per_g": 0.299985,
+  "ASA_m2_per_g": 617.584,
+  "NASA_m2_per_g": 0.0,
+  "N2_Volume_fraction": 0.06654,
+  "N2_pore_volume": 0.0424233,
+  "N2_NAV_Volume_fraction": 0.0,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0
+}

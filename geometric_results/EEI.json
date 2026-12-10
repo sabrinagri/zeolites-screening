@@ -1,0 +1,13 @@
+{
+  "MOF": "EEI.cif",
+  "LCD": 6.18423,
+  "PLD": 2.23772,
+  "AV_Volume_fraction": 0.40912,
+  "AV_cm3_per_g": 0.228678,
+  "ASA_m2_per_g": 0.0,
+  "NASA_m2_per_g": 321.121,
+  "N2_Volume_fraction": 0.0,
+  "N2_pore_volume": 0.0,
+  "N2_NAV_Volume_fraction": 0.03138,
+  "N2_NAV_pore_volume_cm3_per_g": 0.0175399
+}
